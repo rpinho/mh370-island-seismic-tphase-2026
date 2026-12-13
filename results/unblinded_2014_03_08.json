@@ -1,0 +1,326 @@
+{
+  "target_date": "2014-03-08",
+  "valid_stations": [
+    "II.COCO",
+    "II.DGAR",
+    "G.AIS",
+    "IU.NWAO",
+    "IU.MBWA",
+    "AU.FITZ",
+    "II.WRAB"
+  ],
+  "missing_stations": [],
+  "background_tphase_rms_nm_s": {
+    "II.COCO": 195.429,
+    "II.DGAR": 158.387,
+    "G.AIS": 73.993,
+    "IU.NWAO": 15.093,
+    "IU.MBWA": 48.509,
+    "AU.FITZ": 2.533,
+    "II.WRAB": 14.03
+  },
+  "primary_4sta_results": {
+    "a": {
+      "max_score": 25.74292755126953,
+      "frozen_thresh_p1e3": 33.99694697189327,
+      "null_median": 25.518239974975586,
+      "exceeds_p1e3_thresh": false,
+      "best_t0_s": 1752.0,
+      "best_t0_utc": "00:29:12",
+      "best_lat": -33.5,
+      "best_lon": 92.08056612201796,
+      "best_theta": 41.0,
+      "n_contributing": 3,
+      "per_station_scores": {
+        "II.COCO": 0.765,
+        "II.DGAR": 9.853,
+        "G.AIS": 6.946,
+        "IU.NWAO": 8.944
+      },
+      "top_5_peaks": [
+        {
+          "rank": 1,
+          "score": 25.74292755126953,
+          "t0_s": 1752.0,
+          "t0_utc": "00:29:12",
+          "lat": -33.5,
+          "lon": 92.08056612201796,
+          "theta_deg": 41.0
+        },
+        {
+          "rank": 2,
+          "score": 24.162113189697266,
+          "t0_s": 4818.0,
+          "t0_utc": "01:20:18",
+          "lat": -38.5,
+          "lon": 88.7192215591212,
+          "theta_deg": 43.0
+        },
+        {
+          "rank": 3,
+          "score": 24.15120506286621,
+          "t0_s": 5364.0,
+          "t0_utc": "01:29:24",
+          "lat": -32.5,
+          "lon": 96.37888271333104,
+          "theta_deg": 43.0
+        },
+        {
+          "rank": 4,
+          "score": 23.516510009765625,
+          "t0_s": 2460.0,
+          "t0_utc": "00:41:00",
+          "lat": -33.5,
+          "lon": 95.36923053122094,
+          "theta_deg": 43.0
+        },
+        {
+          "rank": 5,
+          "score": 23.399932861328125,
+          "t0_s": 2032.0,
+          "t0_utc": "00:33:52",
+          "lat": -38.5,
+          "lon": 88.7192215591212,
+          "theta_deg": 43.0
+        }
+      ]
+    },
+    "b": {
+      "max_score": 3.7403781414031982,
+      "frozen_thresh_p1e3": 6.905567182540891,
+      "null_median": 4.145108222961426,
+      "exceeds_p1e3_thresh": false,
+      "best_t0_s": 1862.0,
+      "best_t0_utc": "00:31:02",
+      "best_lat": -29.5,
+      "best_lon": 97.58129550234166,
+      "best_theta": 42.0,
+      "n_contributing": 3,
+      "per_station_scores": {
+        "II.COCO": 4.184,
+        "II.DGAR": 2.202,
+        "G.AIS": 5.165,
+        "IU.NWAO": 1.285
+      },
+      "top_5_peaks": [
+        {
+          "rank": 1,
+          "score": 3.7403781414031982,
+          "t0_s": 1862.0,
+          "t0_utc": "00:31:02",
+          "lat": -29.5,
+          "lon": 97.58129550234166,
+          "theta_deg": 42.0
+        },
+        {
+          "rank": 2,
+          "score": 3.646498441696167,
+          "t0_s": 802.0,
+          "t0_utc": "00:13:22",
+          "lat": -40.0,
+          "lon": 80.46267869259744,
+          "theta_deg": 41.0
+        },
+        {
+          "rank": 3,
+          "score": 3.507359743118286,
+          "t0_s": 1648.0,
+          "t0_utc": "00:27:28",
+          "lat": -28.0,
+          "lon": 100.07678891674372,
+          "theta_deg": 43.0
+        },
+        {
+          "rank": 4,
+          "score": 3.436084508895874,
+          "t0_s": 2622.0,
+          "t0_utc": "00:43:42",
+          "lat": -37.5,
+          "lon": 88.29447703793076,
+          "theta_deg": 42.0
+        },
+        {
+          "rank": 5,
+          "score": 3.191258430480957,
+          "t0_s": 80.0,
+          "t0_utc": "00:01:20",
+          "lat": -37.5,
+          "lon": 90.32483805798029,
+          "theta_deg": 43.0
+        }
+      ]
+    },
+    "c": {
+      "max_score": 1.294740080833435,
+      "frozen_thresh_p1e3": 2.0574429230689995,
+      "null_median": 1.4346885681152344,
+      "exceeds_p1e3_thresh": false,
+      "best_t0_s": 1792.0,
+      "best_t0_utc": "00:29:52",
+      "best_lat": -29.0,
+      "best_lon": 96.58178311156558,
+      "best_theta": 41.0,
+      "n_contributing": 2,
+      "per_station_scores": {
+        "II.COCO": 0.778,
+        "II.DGAR": 1.68,
+        "G.AIS": 1.427,
+        "IU.NWAO": 0.045
+      },
+      "top_5_peaks": [
+        {
+          "rank": 1,
+          "score": 1.294740080833435,
+          "t0_s": 1792.0,
+          "t0_utc": "00:29:52",
+          "lat": -29.0,
+          "lon": 96.58178311156558,
+          "theta_deg": 41.0
+        },
+        {
+          "rank": 2,
+          "score": 1.2796709537506104,
+          "t0_s": 2622.0,
+          "t0_utc": "00:43:42",
+          "lat": -37.5,
+          "lon": 88.29447703793076,
+          "theta_deg": 42.0
+        },
+        {
+          "rank": 3,
+          "score": 1.2114111185073853,
+          "t0_s": 4606.0,
+          "t0_utc": "01:16:46",
+          "lat": -25.5,
+          "lon": 99.13680610709525,
+          "theta_deg": 41.0
+        },
+        {
+          "rank": 4,
+          "score": 1.2108454704284668,
+          "t0_s": 1550.0,
+          "t0_utc": "00:25:50",
+          "lat": -39.0,
+          "lon": 87.84431442813423,
+          "theta_deg": 43.0
+        },
+        {
+          "rank": 5,
+          "score": 1.161718487739563,
+          "t0_s": 1996.0,
+          "t0_utc": "00:33:16",
+          "lat": -34.0,
+          "lon": 93.17726681796547,
+          "theta_deg": 42.0
+        }
+      ]
+    }
+  },
+  "full_7sta_max_scores": {
+    "a": 29.940309524536133,
+    "b": 5.5548481941223145,
+    "c": 1.7201133966445923
+  },
+  "body_wave_aus_4sta_pwave": {
+    "max_score": 2.2671396732330322,
+    "best_t0_s": 1376.0,
+    "best_lat": -25.5,
+    "best_lon": 99.13680610709525
+  },
+  "core_window_0010_0035_utc": {
+    "a": {
+      "max_score": 25.74292755126953,
+      "t0_s": 1752.0,
+      "t0_utc": "00:29:12",
+      "lat": -33.5,
+      "lon": 92.08056612201796,
+      "theta_deg": 41.0,
+      "exceeds_p1e3_thresh": false
+    },
+    "b": {
+      "max_score": 3.7403781414031982,
+      "t0_s": 1862.0,
+      "t0_utc": "00:31:02",
+      "lat": -29.5,
+      "lon": 97.58129550234166,
+      "theta_deg": 42.0,
+      "exceeds_p1e3_thresh": false
+    },
+    "c": {
+      "max_score": 1.294740080833435,
+      "t0_s": 1792.0,
+      "t0_utc": "00:29:52",
+      "lat": -29.0,
+      "lon": 96.58178311156558,
+      "theta_deg": 41.0,
+      "exceeds_p1e3_thresh": false
+    }
+  },
+  "usgs_catalog_events": [
+    {
+      "id": "usc000nnpm",
+      "mag": 4.1,
+      "place": "75 km NNE of Tobelo, Indonesia",
+      "time_utc": "2014-03-08T01:13:09Z",
+      "t_rel_20140308_00z_s": 4389.8,
+      "lat": 2.3862,
+      "lon": 128.1896,
+      "depth_km": 63.36,
+      "dist_coco_km": 3824.2,
+      "pred_p_nwao_rel_s": 4820.4,
+      "pred_t_coco_rel_s": 6955.8
+    },
+    {
+      "id": "usc000nnpt",
+      "mag": 4.4,
+      "place": "West Chile Rise",
+      "time_utc": "2014-03-08T00:44:08Z",
+      "t_rel_20140308_00z_s": 2648.4,
+      "lat": -39.0445,
+      "lon": -91.8991,
+      "depth_km": 10.0,
+      "dist_coco_km": 14246.5,
+      "pred_p_nwao_rel_s": 3287.7,
+      "pred_t_coco_rel_s": 12266.7
+    },
+    {
+      "id": "usc000n58z",
+      "mag": 4.5,
+      "place": "75 km WSW of San Antonio de los Cobres, Argentina",
+      "time_utc": "2014-03-08T00:07:36Z",
+      "t_rel_20140308_00z_s": 456.3,
+      "lat": -24.3781,
+      "lon": -67.0385,
+      "depth_km": 164.3,
+      "dist_coco_km": 15587.9,
+      "pred_p_nwao_rel_s": 1095.6,
+      "pred_t_coco_rel_s": 10954.2
+    },
+    {
+      "id": "usc000nbj9",
+      "mag": 4.1,
+      "place": "243 km SSW of Kroya, Indonesia",
+      "time_utc": "2014-03-07T23:52:18Z",
+      "t_rel_20140308_00z_s": -461.4,
+      "lat": -9.6744,
+      "lon": 108.4193,
+      "depth_km": 34.05,
+      "dist_coco_km": 1295.1,
+      "pred_p_nwao_rel_s": -138.5,
+      "pred_t_coco_rel_s": 408.7
+    },
+    {
+      "id": "pr14066014",
+      "mag": 3.7,
+      "place": "84 km N of Culebra, Puerto Rico",
+      "time_utc": "2014-03-07T23:38:50Z",
+      "t_rel_20140308_00z_s": -1269.6,
+      "lat": 19.0631,
+      "lon": -65.3526,
+      "depth_km": 34.0,
+      "dist_coco_km": 17962.1,
+      "pred_p_nwao_rel_s": -630.3,
+      "pred_t_coco_rel_s": 10816.4
+    }
+  ]
+}

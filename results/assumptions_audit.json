@@ -1,0 +1,170 @@
+{
+  "bathymetric_blockage": {
+    "II.COCO": {
+      "Broken_Ridge": {
+        "n_blocked_nodes": 12,
+        "lat_range": [
+          -36.0,
+          -30.5
+        ]
+      },
+      "Ninetyeast_Ridge": {
+        "n_blocked_nodes": 6,
+        "lat_range": [
+          -40.0,
+          -37.5
+        ]
+      },
+      "Naturaliste_Plateau": {
+        "n_blocked_nodes": 0,
+        "lat_range": null
+      }
+    },
+    "II.DGAR": {
+      "Broken_Ridge": {
+        "n_blocked_nodes": 7,
+        "lat_range": [
+          -33.5,
+          -30.5
+        ]
+      },
+      "Ninetyeast_Ridge": {
+        "n_blocked_nodes": 19,
+        "lat_range": [
+          -34.0,
+          -25.0
+        ]
+      },
+      "Naturaliste_Plateau": {
+        "n_blocked_nodes": 0,
+        "lat_range": null
+      }
+    },
+    "G.AIS": {
+      "Broken_Ridge": {
+        "n_blocked_nodes": 15,
+        "lat_range": [
+          -32.0,
+          -25.0
+        ]
+      },
+      "Ninetyeast_Ridge": {
+        "n_blocked_nodes": 0,
+        "lat_range": null
+      },
+      "Naturaliste_Plateau": {
+        "n_blocked_nodes": 0,
+        "lat_range": null
+      }
+    },
+    "IU.NWAO": {
+      "Broken_Ridge": {
+        "n_blocked_nodes": 7,
+        "lat_range": [
+          -32.0,
+          -29.0
+        ]
+      },
+      "Ninetyeast_Ridge": {
+        "n_blocked_nodes": 0,
+        "lat_range": null
+      },
+      "Naturaliste_Plateau": {
+        "n_blocked_nodes": 17,
+        "lat_range": [
+          -40.0,
+          -32.0
+        ]
+      }
+    }
+  },
+  "coupling_energy_budget": {
+    "b777_kinetic_energy_j": 3400000000.0,
+    "b777_kinetic_energy_tnt_tons": 0.813,
+    "sofar_axis_trapped_fraction": 0.2653,
+    "surface_lloyd_mirror_suppression_4hz": 0.00721,
+    "scenarios_at_2000km": {
+      "surface_impact_pessimistic_eta_1e-5": {
+        "eta_sofar": 1e-05,
+        "acoustic_energy_j": 34000.0,
+        "p_rms_pa_at_2000km": 0.45047,
+        "island_vel_nm_s_at_2000km": 9.009
+      },
+      "surface_impact_nominal_eta_1e-4": {
+        "eta_sofar": 0.0001,
+        "acoustic_energy_j": 340000.0,
+        "p_rms_pa_at_2000km": 1.42451,
+        "island_vel_nm_s_at_2000km": 28.49
+      },
+      "surface_impact_optimistic_eta_1e-3": {
+        "eta_sofar": 0.001,
+        "acoustic_energy_j": 3400000.0,
+        "p_rms_pa_at_2000km": 4.50469,
+        "island_vel_nm_s_at_2000km": 90.094
+      },
+      "deep_implosion_nominal_eta_1e-2": {
+        "eta_sofar": 0.01,
+        "acoustic_energy_j": 34000000.0,
+        "p_rms_pa_at_2000km": 14.24509,
+        "island_vel_nm_s_at_2000km": 284.902
+      },
+      "deep_implosion_strong_eta_5e-2": {
+        "eta_sofar": 0.05,
+        "acoustic_energy_j": 170000000.0,
+        "p_rms_pa_at_2000km": 31.85299,
+        "island_vel_nm_s_at_2000km": 637.06
+      }
+    }
+  },
+  "dispersion_and_teleseismic": {
+    "sound_speed_bias_sweep": {
+      "-0.03_km_s": {
+        "a_score": 54.632,
+        "b_score": 24.021,
+        "c_score": 4.453,
+        "b_t0_err_s": 22.0
+      },
+      "-0.02_km_s": {
+        "a_score": 54.632,
+        "b_score": 24.021,
+        "c_score": 4.699,
+        "b_t0_err_s": 14.0
+      },
+      "-0.01_km_s": {
+        "a_score": 54.632,
+        "b_score": 24.049,
+        "c_score": 4.814,
+        "b_t0_err_s": 6.0
+      },
+      "+0.00_km_s": {
+        "a_score": 54.632,
+        "b_score": 24.049,
+        "c_score": 4.876,
+        "b_t0_err_s": 2.0
+      },
+      "+0.01_km_s": {
+        "a_score": 54.632,
+        "b_score": 24.049,
+        "c_score": 4.756,
+        "b_t0_err_s": 18.0
+      },
+      "+0.02_km_s": {
+        "a_score": 54.632,
+        "b_score": 24.021,
+        "c_score": 4.608,
+        "b_t0_err_s": 22.0
+      },
+      "+0.03_km_s": {
+        "a_score": 54.632,
+        "b_score": 24.021,
+        "c_score": 4.316,
+        "b_t0_err_s": 32.0
+      }
+    },
+    "teleseismic_m6_pwave_contamination": {
+      "a_score": 50.59,
+      "b_score": 23.787,
+      "c_score": 2.485
+    }
+  }
+}
