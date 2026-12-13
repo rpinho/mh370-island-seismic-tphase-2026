@@ -1,5 +1,7 @@
 # Blind Multi-Station Indian Ocean Island Seismic & T-Phase Search for MH370 (2014-03-08)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25166826.svg)](https://doi.org/10.5281/zenodo.25166826)
+
 > **SOCIAL EMBARGO: no X/social until Ricardo's green light**
 > Do NOT post anything to X, Instagram, TikTok, or any other social media, and do NOT contact any search operator, government agency, or family member.
 
@@ -74,6 +76,14 @@ python -m src.assumptions_audit
 # 3. Reproduce the 2014-03-08 unblinding from live EarthScope FDSNWS waveforms
 python -m src.unblind
 ```
+
+---
+
+## Citation
+
+If you use this code, data provenance, or analysis, please cite:
+
+> Pinho, R. (2026). *Pre-Registered Blind Multi-Station Indian Ocean Island Seismic and T-Phase Search for MH370 (2014-03-08)* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25166826 (Concept DOI: https://doi.org/10.5281/zenodo.25166825)
 
 ---
 

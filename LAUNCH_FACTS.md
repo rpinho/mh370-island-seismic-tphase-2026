@@ -5,7 +5,7 @@
 
 ## Publication & Provenance
 - **Repository:** https://github.com/rpinho/mh370-island-seismic-tphase-2026
-- **Zenodo DOI:** *(pending minting)*
+- **Zenodo DOI:** https://doi.org/10.5281/zenodo.25166826 (Concept DOI: `10.5281/zenodo.25166825`; Record: https://zenodo.org/records/25166826)
 - **Author:** Ricardo Pinho (ORCID: `0009-0006-2744-2599`)
 - **AI-Assistance Disclosure:** Directed by Ricardo Pinho; analysis, code, and independent blind `CLEAN_ROOM` refereeing (R1 and R2) were performed by AI agents; all headline numbers were reproduced bit-for-bit from an isolated fresh clone (`9/9` pytest passed; `diff = 0.000e+00` on Detectors A, B, C for `2014-03-08` and all 12 control days; `AUDIT_EXACT_MATCH: True` on `assumptions_audit.json`). Not externally peer-reviewed.
 - **Independent Blind Referee Verdict:** R2 **`VERDICT: ACCEPT`** (`9/9` pytest passed; fresh-clone bit-for-bit reproducibility verified — see `REFEREE_R1.md` and `REFEREE_R2.md`).
